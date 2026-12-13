@@ -7,6 +7,5 @@
   ],
   "name": "copado-pr-poc",
   "namespace": "",
-  "sfdcLoginUrl": "https://salesforce.com",
   "sourceApiVersion": "68.0"
 }
