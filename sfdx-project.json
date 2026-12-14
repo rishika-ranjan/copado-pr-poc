@@ -1,0 +1,11 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "copado-pr-poc",
+  "namespace": "",
+  "sourceApiVersion": "68.0"
+}
